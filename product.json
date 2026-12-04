@@ -1,0 +1,42 @@
+{
+  "name": "كرك الشيخة",
+  "nameEn": "Karak Al Sheikha",
+  "type": "خلطة شاي وبهارات جاهزة للتحضير",
+  "ingredients": [
+    "شاي",
+    "هيل",
+    "زنجبيل",
+    "قرفة",
+    "زعفران",
+    "مسمار"
+  ],
+  "price": {
+    "amount": 20.0,
+    "currency": "SAR",
+    "per": "علبة",
+    "includesDelivery": false
+  },
+  "delivery": {
+    "free": true,
+    "freeArea": "محافظة البدائع، منطقة القصيم، المملكة العربية السعودية",
+    "outsideArea": "يُتفق على التوصيل عبر واتساب",
+    "notes": "السعر لا يشمل التوصيل"
+  },
+  "maxOrderQty": 24,
+  "order": {
+    "method": "WhatsApp",
+    "phoneLocal": "0570308101",
+    "phoneIntl": "+966570308101",
+    "url": "https://wa.me/966570308101"
+  },
+  "preparation": {
+    "timeMinutes": 10,
+    "steps": [
+      "لتر ماء مغلي مع فنجان سكر.",
+      "بعد الغليان نضع ملعقة ونصف من خليط الكرك على الماء المغلي المضاف عليه فنجان السكر.",
+      "يضاف حليب سائل مبخر ويغلي 10 دقائق. وبالعافية."
+    ]
+  },
+  "url": "https://mahdiyadevsupportbot-max.github.io/karak-alsheikha/",
+  "updated": "2026-12-04"
+}
