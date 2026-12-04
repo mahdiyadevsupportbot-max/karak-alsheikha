@@ -240,14 +240,15 @@
   .card{
     background:#fff; border:1px solid rgba(107,67,38,.14); border-radius:var(--radius);
     padding:28px 24px 26px; position:relative; overflow:hidden;
+    display:flex; flex-direction:column;
     transition:transform .3s ease, box-shadow .3s ease, border-color .3s;
   }
   .card:hover{transform:translateY(-6px); box-shadow:0 30px 50px -34px rgba(74,42,20,.55); border-color:rgba(185,138,74,.5)}
-  .card .num{position:absolute; top:14px; inset-inline-end:20px; font-family:var(--font-display); font-size:1.7rem; color:rgba(107,67,38,.16)}
+  .card .num{position:absolute; top:14px; inset-inline-end:20px; font-family:var(--font-display); font-size:1.7rem; color:rgba(107,67,38,.26)}
   .card .ico{width:48px;height:48px;border-radius:14px; display:grid; place-items:center; background:linear-gradient(145deg,#F7EDDB,#EBD9BB); margin-bottom:18px}
   .card .ico svg{width:24px;height:24px;stroke:#8A5A2B}
   .card h3{font-size:1.08rem; margin-bottom:8px; color:#2B1A0E}
-  .card p{margin:0; font-size:.92rem; color:#6B5745; line-height:1.7}
+  .card p{margin:0; margin-top:auto; padding-top:6px; font-size:.92rem; color:#6B5745; line-height:1.7}
   @media(max-width:1000px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:520px){.feature-grid{grid-template-columns:1fr}}
 
@@ -456,7 +457,7 @@
   .mobile-bar .mb-info b{display:block; font-size:.95rem; color:#F4E6CB}
   .mobile-bar .mb-info span{font-size:.7rem; color:#A8947B}
   .mobile-bar .btn{flex:1; padding:13px 18px; font-size:.92rem}
-  @media(max-width:900px){ .mobile-bar{display:flex} .fab{bottom:86px} }
+  @media(max-width:900px){ .mobile-bar{display:flex} .fab{display:none} }
 
   /* ---------- dialog ---------- */
   dialog{
